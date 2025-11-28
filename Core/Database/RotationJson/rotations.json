@@ -1,0 +1,661 @@
+{
+  "WoW_Classic_MoP_Rotations": {
+    "Death_Knight": {
+      "Blood": {
+        "role": "Tank",
+        "spec_id": "250",
+        "single_target": [
+          {"spell": "Death Strike", "spell_id": "49998", "priority": 1, "description": "Primary threat and survival ability"},
+          {"spell": "Outbreak", "spell_id": "77575", "priority": 2, "description": "Apply diseases"},
+          {"spell": "Heart Strike", "spell_id": "55050", "priority": 3, "description": "Main threat generator"},
+          {"spell": "Blood Boil", "spell_id": "48721", "priority": 4, "description": "Use with Crimson Scourge proc"},
+          {"spell": "Rune Strike", "spell_id": "56815", "priority": 5, "description": "Avoid Runic Power cap"},
+          {"spell": "Horn of Winter", "spell_id": "57330", "priority": 6, "description": "Filler ability"}
+        ],
+        "aoe": [
+          {"spell": "Death and Decay", "spell_id": "43265", "priority": 1, "description": "On cooldown AoE"},
+          {"spell": "Outbreak", "spell_id": "77575", "priority": 2, "description": "Apply diseases"},
+          {"spell": "Blood Boil", "spell_id": "48721", "priority": 3, "description": "Maintain diseases on all targets"},
+          {"spell": "Pestilence", "spell_id": "50842", "priority": 4, "description": "Spread diseases"},
+          {"spell": "Death Strike", "spell_id": "49998", "priority": 5, "description": "For survivability"},
+          {"spell": "Rune Strike", "spell_id": "56815", "priority": 6, "description": "Manage Runic Power"}
+        ]
+      },
+      "Frost": {
+        "role": "DPS",
+        "spec_id": "251",
+        "single_target": [
+          {"spell": "Outbreak", "spell_id": "77575", "priority": 1, "description": "Apply diseases"},
+          {"spell": "Obliterate", "spell_id": "49020", "priority": 2, "description": "Main damage dealer"},
+          {"spell": "Frost Strike", "spell_id": "49143", "priority": 3, "description": "Runic Power spender"},
+          {"spell": "Howling Blast", "spell_id": "49184", "priority": 4, "description": "With Rime proc"},
+          {"spell": "Horn of Winter", "spell_id": "57330", "priority": 5, "description": "Filler ability"}
+        ],
+        "aoe": [
+          {"spell": "Howling Blast", "spell_id": "49184", "priority": 1, "description": "AoE ability"},
+          {"spell": "Outbreak", "spell_id": "77575", "priority": 2, "description": "Apply diseases"},
+          {"spell": "Obliterate", "spell_id": "49020", "priority": 3, "description": "Main damage"},
+          {"spell": "Frost Strike", "spell_id": "49143", "priority": 4, "description": "Runic Power dump"}
+        ]
+      },
+      "Unholy": {
+        "role": "DPS",
+        "spec_id": "252",
+        "single_target": [
+          {"spell": "Army of the Dead", "spell_id": "42650", "priority": 1, "description": "Pre-pull summon"},
+          {"spell": "Death and Decay", "spell_id": "43265", "priority": 2, "description": "Opener and on cooldown"},
+          {"spell": "Outbreak", "spell_id": "77575", "priority": 3, "description": "Apply diseases with buffs"},
+          {"spell": "Summon Gargoyle", "spell_id": "49206", "priority": 4, "description": "With cooldowns"},
+          {"spell": "Festering Strike", "spell_id": "85948", "priority": 5, "description": "2x to convert runes"},
+          {"spell": "Scourge Strike", "spell_id": "55090", "priority": 6, "description": "Consume Death Runes"},
+          {"spell": "Death Coil", "spell_id": "47541", "priority": 7, "description": "Consume Runic Power"},
+          {"spell": "Dark Transformation", "spell_id": "63560", "priority": 8, "description": "On cooldown"},
+          {"spell": "Soul Reaper", "spell_id": "130735", "priority": 9, "description": "Execute phase"}
+        ],
+        "aoe": [
+          {"spell": "Death and Decay", "spell_id": "43265", "priority": 1, "description": "Primary AoE"},
+          {"spell": "Outbreak", "spell_id": "77575", "priority": 2, "description": "Apply diseases"},
+          {"spell": "Blood Boil", "spell_id": "48721", "priority": 3, "description": "Spread diseases"},
+          {"spell": "Pestilence", "spell_id": "50842", "priority": 4, "description": "Disease spread"},
+          {"spell": "Scourge Strike", "spell_id": "55090", "priority": 5, "description": "Main damage"},
+          {"spell": "Death Coil", "spell_id": "47541", "priority": 6, "description": "Runic Power dump"}
+        ]
+      }
+    },
+    "Druid": {
+      "Balance": {
+        "role": "DPS",
+        "spec_id": "102",
+        "single_target": [
+          {"spell": "Moonfire", "spell_id": "8921", "priority": 1, "description": "Maintain DoT"},
+          {"spell": "Sunfire", "spell_id": "93402", "priority": 2, "description": "Maintain DoT"},
+          {"spell": "Starsurge", "spell_id": "78674", "priority": 3, "description": "With Shooting Stars proc"},
+          {"spell": "Starfire", "spell_id": "2912", "priority": 4, "description": "Solar Eclipse"},
+          {"spell": "Wrath", "spell_id": "5176", "priority": 5, "description": "Lunar Eclipse"}
+        ],
+        "aoe": [
+          {"spell": "Hurricane", "spell_id": "16914", "priority": 1, "description": "Channel AoE"},
+          {"spell": "Moonfire", "spell_id": "8921", "priority": 2, "description": "DoT all targets"},
+          {"spell": "Sunfire", "spell_id": "93402", "priority": 3, "description": "DoT all targets"},
+          {"spell": "Starsurge", "spell_id": "78674", "priority": 4, "description": "With procs"}
+        ]
+      },
+      "Feral": {
+        "role": "DPS",
+        "spec_id": "103",
+        "single_target": [
+          {"spell": "Savage Roar", "spell_id": "52610", "priority": 1, "description": "Maintain damage buff"},
+          {"spell": "Rake", "spell_id": "1822", "priority": 2, "description": "Maintain DoT"},
+          {"spell": "Rip", "spell_id": "1079", "priority": 3, "description": "Maintain DoT"},
+          {"spell": "Ferocious Bite", "spell_id": "22568", "priority": 4, "description": "At 5 combo points when Rip up"},
+          {"spell": "Shred", "spell_id": "5221", "priority": 5, "description": "From behind"},
+          {"spell": "Mangle", "spell_id": "33917", "priority": 6, "description": "When Shred unavailable"}
+        ],
+        "aoe": [
+          {"spell": "Thrash", "spell_id": "106832", "priority": 1, "description": "Maintain DoT debuff"},
+          {"spell": "Swipe", "spell_id": "62078", "priority": 2, "description": "AoE ability"},
+          {"spell": "Rake", "spell_id": "1822", "priority": 3, "description": "On multiple targets"},
+          {"spell": "Savage Roar", "spell_id": "52610", "priority": 4, "description": "Maintain buff"}
+        ]
+      },
+      "Guardian": {
+        "role": "Tank",
+        "spec_id": "104",
+        "single_target": [
+          {"spell": "Thrash", "spell_id": "77758", "priority": 1, "description": "Maintain DoT"},
+          {"spell": "Mangle", "spell_id": "33917", "priority": 2, "description": "Primary threat"},
+          {"spell": "Lacerate", "spell_id": "33745", "priority": 3, "description": "Maintain 3 stacks"},
+          {"spell": "Maul", "spell_id": "6807", "priority": 4, "description": "With excess rage"},
+          {"spell": "Faerie Fire", "spell_id": "770", "priority": 5, "description": "Armor reduction"}
+        ],
+        "aoe": [
+          {"spell": "Thrash", "spell_id": "77758", "priority": 1, "description": "Maintain on all"},
+          {"spell": "Swipe", "spell_id": "779", "priority": 2, "description": "AoE threat"},
+          {"spell": "Mangle", "spell_id": "33917", "priority": 3, "description": "Primary ability"},
+          {"spell": "Maul", "spell_id": "6807", "priority": 4, "description": "Rage dump"}
+        ]
+      },
+      "Restoration": {
+        "role": "Healer",
+        "spec_id": "105",
+        "priority": [
+          {"spell": "Lifebloom", "spell_id": "33763", "priority": 1, "description": "Maintain on tank"},
+          {"spell": "Wild Growth", "spell_id": "48438", "priority": 2, "description": "Raid damage healing"},
+          {"spell": "Regrowth", "spell_id": "8936", "priority": 3, "description": "Emergency heal"},
+          {"spell": "Rejuvenation", "spell_id": "774", "priority": 4, "description": "Maintenance healing"},
+          {"spell": "Healing Touch", "spell_id": "5185", "priority": 5, "description": "With Nature's Swiftness"},
+          {"spell": "Nourish", "spell_id": "50464", "priority": 6, "description": "Efficient single target"}
+        ]
+      }
+    },
+    "Hunter": {
+      "Beast_Mastery": {
+        "role": "DPS",
+        "spec_id": "253",
+        "single_target": [
+          {"spell": "Hunter's Mark", "spell_id": "1130", "priority": 1, "description": "Target marking"},
+          {"spell": "Bestial Wrath", "spell_id": "19574", "priority": 2, "description": "On cooldown"},
+          {"spell": "Kill Command", "spell_id": "34026", "priority": 3, "description": "Pet ability"},
+          {"spell": "Arcane Shot", "spell_id": "3044", "priority": 4, "description": "Above 50 Focus"},
+          {"spell": "Cobra Shot", "spell_id": "77767", "priority": 5, "description": "Focus builder"},
+          {"spell": "Kill Shot", "spell_id": "53351", "priority": 6, "description": "Execute ability"}
+        ],
+        "aoe": [
+          {"spell": "Multi-Shot", "spell_id": "2643", "priority": 1, "description": "AoE ability"},
+          {"spell": "Beast Cleave", "spell_id": "115939", "priority": 2, "description": "Pet cleave"},
+          {"spell": "Cobra Shot", "spell_id": "77767", "priority": 3, "description": "Focus management"},
+          {"spell": "Kill Command", "spell_id": "34026", "priority": 4, "description": "Pet damage"}
+        ]
+      },
+      "Marksmanship": {
+        "role": "DPS",
+        "spec_id": "254",
+        "single_target": [
+          {"spell": "Hunter's Mark", "spell_id": "1130", "priority": 1, "description": "Target marking"},
+          {"spell": "Aimed Shot", "spell_id": "19434", "priority": 2, "description": "Hard hitting shot"},
+          {"spell": "Chimera Shot", "spell_id": "53209", "priority": 3, "description": "Signature ability"},
+          {"spell": "Steady Shot", "spell_id": "56641", "priority": 4, "description": "2-3 casts for buff"},
+          {"spell": "Arcane Shot", "spell_id": "3044", "priority": 5, "description": "Above 50 Focus"},
+          {"spell": "Kill Shot", "spell_id": "53351", "priority": 6, "description": "Execute ability"}
+        ],
+        "aoe": [
+          {"spell": "Multi-Shot", "spell_id": "2643", "priority": 1, "description": "AoE ability"},
+          {"spell": "Aimed Shot", "spell_id": "19434", "priority": 2, "description": "Multi-Shot proc"},
+          {"spell": "Steady Shot", "spell_id": "56641", "priority": 3, "description": "Focus builder"}
+        ]
+      },
+      "Survival": {
+        "role": "DPS",
+        "spec_id": "255",
+        "single_target": [
+          {"spell": "Glaive Toss", "spell_id": "117050", "priority": 1, "description": "Pre-pull ability"},
+          {"spell": "Explosive Shot", "spell_id": "53301", "priority": 2, "description": "Main damage"},
+          {"spell": "A Murder of Crows", "spell_id": "131894", "priority": 3, "description": "DoT ability"},
+          {"spell": "Black Arrow", "spell_id": "3674", "priority": 4, "description": "Maintain DoT"},
+          {"spell": "Serpent Sting", "spell_id": "1978", "priority": 5, "description": "Maintain DoT"},
+          {"spell": "Kill Shot", "spell_id": "53351", "priority": 6, "description": "Execute ability"},
+          {"spell": "Arcane Shot", "spell_id": "3044", "priority": 7, "description": "Above 50 Focus"},
+          {"spell": "Cobra Shot", "spell_id": "77767", "priority": 8, "description": "Focus builder"}
+        ],
+        "aoe": [
+          {"spell": "Explosive Shot", "spell_id": "53301", "priority": 1, "description": "With Lock and Load"},
+          {"spell": "Multi-Shot", "spell_id": "2643", "priority": 2, "description": "AoE ability"},
+          {"spell": "Black Arrow", "spell_id": "3674", "priority": 3, "description": "DoT spread"},
+          {"spell": "Glaive Toss", "spell_id": "117050", "priority": 4, "description": "AoE damage"},
+          {"spell": "Cobra Shot", "spell_id": "77767", "priority": 5, "description": "Focus management"}
+        ]
+      }
+    },
+    "Mage": {
+      "Arcane": {
+        "role": "DPS",
+        "spec_id": "62",
+        "single_target": [
+          {"spell": "Rune of Power", "spell_id": "116011", "priority": 1, "description": "Maintain positioning"},
+          {"spell": "Living Bomb", "spell_id": "44457", "priority": 2, "description": "1-2 targets"},
+          {"spell": "Nether Tempest", "spell_id": "114923", "priority": 2, "description": "3-5 targets"},
+          {"spell": "Arcane Power", "spell_id": "12042", "priority": 3, "description": "Burst phase"},
+          {"spell": "Alter Time", "spell_id": "108978", "priority": 4, "description": "With Arcane Power"},
+          {"spell": "Arcane Missiles", "spell_id": "5143", "priority": 5, "description": "At 4 charges with proc"},
+          {"spell": "Arcane Barrage", "spell_id": "44425", "priority": 6, "description": "At 4 charges, no proc"},
+          {"spell": "Arcane Blast", "spell_id": "30451", "priority": 7, "description": "Charge builder"}
+        ],
+        "aoe": [
+          {"spell": "Rune of Power", "spell_id": "116011", "priority": 1, "description": "Positioning buff"},
+          {"spell": "Nether Tempest", "spell_id": "114923", "priority": 2, "description": "On all targets"},
+          {"spell": "Arcane Barrage", "spell_id": "44425", "priority": 3, "description": "At 4 charges"},
+          {"spell": "Cone of Cold", "spell_id": "120", "priority": 4, "description": "If glyphed"},
+          {"spell": "Arcane Explosion", "spell_id": "1449", "priority": 5, "description": "Filler AoE"}
+        ]
+      },
+      "Fire": {
+        "role": "DPS",
+        "spec_id": "63",
+        "single_target": [
+          {"spell": "Living Bomb", "spell_id": "44457", "priority": 1, "description": "Maintain DoT"},
+          {"spell": "Combustion", "spell_id": "11129", "priority": 2, "description": "With strong Ignite"},
+          {"spell": "Pyroblast", "spell_id": "11366", "priority": 3, "description": "With Pyroblast! and Heating Up"},
+          {"spell": "Inferno Blast", "spell_id": "108853", "priority": 4, "description": "With Heating Up proc"},
+          {"spell": "Fireball", "spell_id": "133", "priority": 5, "description": "Main cast"},
+          {"spell": "Scorch", "spell_id": "2948", "priority": 6, "description": "While moving"}
+        ],
+        "aoe": [
+          {"spell": "Nether Tempest", "spell_id": "114923", "priority": 1, "description": "Maintain on all"},
+          {"spell": "Living Bomb", "spell_id": "44457", "priority": 1, "description": "Maintain on all"},
+          {"spell": "Pyroblast", "spell_id": "11366", "priority": 2, "description": "Spread with procs"},
+          {"spell": "Flamestrike", "spell_id": "2120", "priority": 3, "description": "5+ targets"},
+          {"spell": "Arcane Explosion", "spell_id": "1449", "priority": 4, "description": "5+ targets"}
+        ]
+      },
+      "Frost": {
+        "role": "DPS",
+        "spec_id": "64",
+        "single_target": [
+          {"spell": "Nether Tempest", "spell_id": "114923", "priority": 1, "description": "Maintain DoT"},
+          {"spell": "Living Bomb", "spell_id": "44457", "priority": 1, "description": "Maintain DoT"},
+          {"spell": "Frozen Orb", "spell_id": "84714", "priority": 2, "description": "On cooldown"},
+          {"spell": "Ice Lance", "spell_id": "30455", "priority": 3, "description": "With Fingers of Frost"},
+          {"spell": "Frostbolt", "spell_id": "116", "priority": 4, "description": "Main cast"},
+          {"spell": "Ice Lance", "spell_id": "30455", "priority": 5, "description": "Brain Freeze proc"}
+        ],
+        "aoe": [
+          {"spell": "Nether Tempest", "spell_id": "114923", "priority": 1, "description": "On all targets"},
+          {"spell": "Frozen Orb", "spell_id": "84714", "priority": 2, "description": "AoE ability"},
+          {"spell": "Blizzard", "spell_id": "10", "priority": 3, "description": "Channel AoE"},
+          {"spell": "Frost Nova", "spell_id": "122", "priority": 4, "description": "AoE freeze"},
+          {"spell": "Ice Lance", "spell_id": "30455", "priority": 5, "description": "Follow up Nova"}
+        ]
+      }
+    },
+    "Monk": {
+      "Brewmaster": {
+        "role": "Tank",
+        "spec_id": "268",
+        "single_target": [
+          {"spell": "Stance of the Sturdy Ox", "spell_id": "103985", "priority": 1, "description": "Tank stance"},
+          {"spell": "Guard", "spell_id": "115295", "priority": 2, "description": "Maintain shield"},
+          {"spell": "Shuffle", "spell_id": "115307", "priority": 3, "description": "Maintain via Blackout Kick"},
+          {"spell": "Tiger Power", "spell_id": "125359", "priority": 4, "description": "Maintain via Tiger Palm"},
+          {"spell": "Elusive Brew", "spell_id": "115308", "priority": 5, "description": "At 7-8 charges"},
+          {"spell": "Purifying Brew", "spell_id": "119582", "priority": 6, "description": "Red Stagger"},
+          {"spell": "Chi Wave", "spell_id": "115098", "priority": 7, "description": "On cooldown"},
+          {"spell": "Keg Smash", "spell_id": "121253", "priority": 8, "description": "On cooldown"},
+          {"spell": "Blackout Kick", "spell_id": "100784", "priority": 9, "description": "Shuffle maintenance"},
+          {"spell": "Jab", "spell_id": "100780", "priority": 10, "description": "Generate Chi"},
+          {"spell": "Expel Harm", "spell_id": "115072", "priority": 11, "description": "Generate Chi + healing"}
+        ],
+        "aoe": [
+          {"spell": "Shuffle", "spell_id": "115307", "priority": 1, "description": "Maintain buff"},
+          {"spell": "Keg Smash", "spell_id": "121253", "priority": 2, "description": "AoE ability"},
+          {"spell": "Breath of Fire", "spell_id": "115181", "priority": 3, "description": "AoE damage"},
+          {"spell": "Spinning Crane Kick", "spell_id": "101546", "priority": 4, "description": "3+ enemies"},
+          {"spell": "Rushing Jade Wind", "spell_id": "116847", "priority": 5, "description": "If talented"}
+        ]
+      },
+      "Mistweaver": {
+        "role": "Healer",
+        "spec_id": "270",
+        "priority": [
+          {"spell": "Stance of the Wise Serpent", "spell_id": "115070", "priority": 1, "description": "Healing stance"},
+          {"spell": "Renewing Mist", "spell_id": "115151", "priority": 2, "description": "Smart heal"},
+          {"spell": "Uplift", "spell_id": "116670", "priority": 3, "description": "With multiple Renewing Mists"},
+          {"spell": "Enveloping Mist", "spell_id": "124682", "priority": 4, "description": "Tank healing"},
+          {"spell": "Soothing Mist", "spell_id": "115175", "priority": 5, "description": "Channel heal"},
+          {"spell": "Surging Mist", "spell_id": "116694", "priority": 6, "description": "Emergency heal"},
+          {"spell": "Chi Wave", "spell_id": "115098", "priority": 7, "description": "Damage and healing"}
+        ]
+      },
+      "Windwalker": {
+        "role": "DPS",
+        "spec_id": "269",
+        "single_target": [
+          {"spell": "Stance of the Fierce Tiger", "spell_id": "103985", "priority": 1, "description": "DPS stance"},
+          {"spell": "Tiger Power", "spell_id": "125359", "priority": 2, "description": "Maintain via Tiger Palm"},
+          {"spell": "Rising Sun Kick", "spell_id": "107428", "priority": 3, "description": "On cooldown"},
+          {"spell": "Fists of Fury", "spell_id": "113656", "priority": 4, "description": "On cooldown"},
+          {"spell": "Chi Wave", "spell_id": "115098", "priority": 5, "description": "On cooldown"},
+          {"spell": "Blackout Kick", "spell_id": "100784", "priority": 6, "description": "Finisher"},
+          {"spell": "Tiger Palm", "spell_id": "100787", "priority": 7, "description": "Chi builder"},
+          {"spell": "Jab", "spell_id": "100780", "priority": 8, "description": "Generate Chi"},
+          {"spell": "Expel Harm", "spell_id": "115072", "priority": 9, "description": "If low health"}
+        ],
+        "aoe": [
+          {"spell": "Spinning Crane Kick", "spell_id": "101546", "priority": 1, "description": "3+ enemies"},
+          {"spell": "Tiger Power", "spell_id": "125359", "priority": 2, "description": "Maintain buff"},
+          {"spell": "Rising Sun Kick", "spell_id": "107428", "priority": 3, "description": "AoE damage"},
+          {"spell": "Chi Wave", "spell_id": "115098", "priority": 4, "description": "Damage spread"}
+        ]
+      }
+    },
+    "Paladin": {
+      "Holy": {
+        "role": "Healer",
+        "spec_id": "65",
+        "priority": [
+          {"spell": "Beacon of Light", "spell_id": "53563", "priority": 1, "description": "On tank"},
+          {"spell": "Holy Shock", "spell_id": "20473", "priority": 2, "description": "On cooldown"},
+          {"spell": "Word of Glory", "spell_id": "85673", "priority": 3, "description": "At 3 Holy Power"},
+          {"spell": "Divine Light", "spell_id": "82326", "priority": 4, "description": "Heavy damage"},
+          {"spell": "Holy Light", "spell_id": "635", "priority": 5, "description": "Efficient healing"},
+          {"spell": "Light of Dawn", "spell_id": "85222", "priority": 6, "description": "AoE healing"}
+        ]
+      },
+      "Protection": {
+        "role": "Tank",
+        "spec_id": "66",
+        "single_target": [
+          {"spell": "Seal of Insight", "spell_id": "20165", "priority": 1, "description": "Maintain seal"},
+          {"spell": "Shield of the Righteous", "spell_id": "53600", "priority": 2, "description": "At 3 Holy Power"},
+          {"spell": "Crusader Strike", "spell_id": "35395", "priority": 3, "description": "Generate Holy Power"},
+          {"spell": "Judgment", "spell_id": "20271", "priority": 4, "description": "On cooldown"},
+          {"spell": "Hammer of Wrath", "spell_id": "24275", "priority": 5, "description": "Ranged ability"},
+          {"spell": "Avenger's Shield", "spell_id": "31935", "priority": 6, "description": "Ranged threat"}
+        ],
+        "aoe": [
+          {"spell": "Avenger's Shield", "spell_id": "31935", "priority": 1, "description": "AoE threat"},
+          {"spell": "Hammer of the Righteous", "spell_id": "53595", "priority": 2, "description": "AoE Holy Power"},
+          {"spell": "Consecration", "spell_id": "26573", "priority": 3, "description": "Ground AoE"},
+          {"spell": "Shield of the Righteous", "spell_id": "53600", "priority": 4, "description": "At 3 Holy Power"}
+        ]
+      },
+      "Retribution": {
+        "role": "DPS",
+        "spec_id": "70",
+        "single_target": [
+          {"spell": "Seal of Truth", "spell_id": "31801", "priority": 1, "description": "Maintain seal"},
+          {"spell": "Templar's Verdict", "spell_id": "85256", "priority": 2, "description": "At 3 Holy Power"},
+          {"spell": "Crusader Strike", "spell_id": "35395", "priority": 3, "description": "Generate Holy Power"},
+          {"spell": "Judgment", "spell_id": "20271", "priority": 4, "description": "On cooldown"},
+          {"spell": "Hammer of Wrath", "spell_id": "24275", "priority": 5, "description": "Ranged ability"},
+          {"spell": "Exorcism", "spell_id": "879", "priority": 6, "description": "Art of War proc"}
+        ],
+        "aoe": [
+          {"spell": "Divine Storm", "spell_id": "53385", "priority": 1, "description": "At 3 Holy Power"},
+          {"spell": "Hammer of the Righteous", "spell_id": "53595", "priority": 2, "description": "AoE Holy Power"},
+          {"spell": "Consecration", "spell_id": "26573", "priority": 3, "description": "Ground AoE"},
+          {"spell": "Judgment", "spell_id": "20271", "priority": 4, "description": "On cooldown"}
+        ]
+      }
+    },
+    "Priest": {
+      "Discipline": {
+        "role": "Healer",
+        "spec_id": "256",
+        "priority": [
+          {"spell": "Power Word: Shield", "spell_id": "17", "priority": 1, "description": "Tank protection"},
+          {"spell": "Smite", "spell_id": "585", "priority": 2, "description": "Atonement healing"},
+          {"spell": "Holy Fire", "spell_id": "14914", "priority": 3, "description": "Atonement healing"},
+          {"spell": "Penance", "spell_id": "47540", "priority": 4, "description": "Channel heal/damage"},
+          {"spell": "Prayer of Mending", "spell_id": "33076", "priority": 5, "description": "Smart heal"},
+          {"spell": "Greater Heal", "spell_id": "2060", "priority": 6, "description": "Emergency heal"},
+          {"spell": "Prayer of Healing", "spell_id": "596", "priority": 7, "description": "AoE healing"}
+        ]
+      },
+      "Holy": {
+        "role": "Healer",
+        "spec_id": "257",
+        "priority": [
+          {"spell": "Renew", "spell_id": "139", "priority": 1, "description": "Maintenance HoT"},
+          {"spell": "Circle of Healing", "spell_id": "34861", "priority": 2, "description": "AoE healing"},
+          {"spell": "Greater Heal", "spell_id": "2060", "priority": 3, "description": "Single target heal"},
+          {"spell": "Prayer of Mending", "spell_id": "33076", "priority": 4, "description": "Smart heal"},
+          {"spell": "Prayer of Healing", "spell_id": "596", "priority": 5, "description": "Group healing"},
+          {"spell": "Heal", "spell_id": "2050", "priority": 6, "description": "Efficient heal"}
+        ]
+      },
+      "Shadow": {
+        "role": "DPS",
+        "spec_id": "258",
+        "single_target": [
+          {"spell": "Shadowform", "spell_id": "15473", "priority": 1, "description": "Maintain form"},
+          {"spell": "Devouring Plague", "spell_id": "2944", "priority": 2, "description": "At 3 Shadow Orbs"},
+          {"spell": "Shadow Word: Death", "spell_id": "32379", "priority": 3, "description": "Execute ability"},
+          {"spell": "Mind Blast", "spell_id": "8092", "priority": 4, "description": "On cooldown"},
+          {"spell": "Vampiric Touch", "spell_id": "34914", "priority": 5, "description": "Maintain DoT"},
+          {"spell": "Shadow Word: Pain", "spell_id": "589", "priority": 6, "description": "Maintain DoT"},
+          {"spell": "Mind Spike", "spell_id": "73510", "priority": 7, "description": "Surge of Darkness proc"},
+          {"spell": "Cascade", "spell_id": "121135", "priority": 8, "description": "On cooldown"},
+          {"spell": "Divine Star", "spell_id": "110744", "priority": 8, "description": "On cooldown"},
+          {"spell": "Halo", "spell_id": "120517", "priority": 8, "description": "On cooldown"},
+          {"spell": "Mind Flay", "spell_id": "15407", "priority": 9, "description": "Filler cast"}
+        ],
+        "aoe": [
+          {"spell": "Mind Sear", "spell_id": "48045", "priority": 1, "description": "5+ targets"},
+          {"spell": "Shadow Word: Pain", "spell_id": "589", "priority": 2, "description": "DoT all targets"},
+          {"spell": "Vampiric Touch", "spell_id": "34914", "priority": 3, "description": "DoT all targets"},
+          {"spell": "Cascade", "spell_id": "121135", "priority": 4, "description": "AoE damage"},
+          {"spell": "Divine Star", "spell_id": "110744", "priority": 4, "description": "AoE damage"},
+          {"spell": "Halo", "spell_id": "120517", "priority": 4, "description": "AoE damage"}
+        ]
+      }
+    },
+    "Rogue": {
+      "Assassination": {
+        "role": "DPS",
+        "spec_id": "259",
+        "single_target": [
+          {"spell": "Slice and Dice", "spell_id": "5171", "priority": 1, "description": "Maintain attack speed buff"},
+          {"spell": "Rupture", "spell_id": "1943", "priority": 2, "description": "Maintain DoT"},
+          {"spell": "Mutilate", "spell_id": "1329", "priority": 3, "description": "Combo point builder"},
+          {"spell": "Envenom", "spell_id": "32645", "priority": 4, "description": "At 4-5 combo points"},
+          {"spell": "Dispatch", "spell_id": "111240", "priority": 5, "description": "Execute ability"}
+        ],
+        "aoe": [
+          {"spell": "Fan of Knives", "spell_id": "51723", "priority": 1, "description": "AoE ability"},
+          {"spell": "Crimson Tempest", "spell_id": "121411", "priority": 2, "description": "AoE DoT"},
+          {"spell": "Rupture", "spell_id": "1943", "priority": 3, "description": "On multiple targets"}
+        ]
+      },
+      "Combat": {
+        "role": "DPS",
+        "spec_id": "260",
+        "single_target": [
+          {"spell": "Slice and Dice", "spell_id": "5171", "priority": 1, "description": "Maintain attack speed buff"},
+          {"spell": "Revealing Strike", "spell_id": "84617", "priority": 2, "description": "Damage amplifier"},
+          {"spell": "Sinister Strike", "spell_id": "1752", "priority": 3, "description": "Combo point builder"},
+          {"spell": "Eviscerate", "spell_id": "2098", "priority": 4, "description": "At 4-5 combo points"},
+          {"spell": "Killing Spree", "spell_id": "51690", "priority": 5, "description": "Cooldown ability"}
+        ],
+        "aoe": [
+          {"spell": "Blade Flurry", "spell_id": "13877", "priority": 1, "description": "Cleave toggle"},
+          {"spell": "Sinister Strike", "spell_id": "1752", "priority": 2, "description": "Combo builder"},
+          {"spell": "Eviscerate", "spell_id": "2098", "priority": 3, "description": "Finisher"}
+        ]
+      },
+      "Subtlety": {
+        "role": "DPS",
+        "spec_id": "261",
+        "single_target": [
+          {"spell": "Slice and Dice", "spell_id": "5171", "priority": 1, "description": "Maintain attack speed buff"},
+          {"spell": "Rupture", "spell_id": "1943", "priority": 2, "description": "Maintain DoT"},
+          {"spell": "Backstab", "spell_id": "53", "priority": 3, "description": "From stealth/behind"},
+          {"spell": "Eviscerate", "spell_id": "2098", "priority": 4, "description": "At 4-5 combo points"},
+          {"spell": "Shadow Clone", "spell_id": "121471", "priority": 5, "description": "Cooldown ability"}
+        ],
+        "aoe": [
+          {"spell": "Fan of Knives", "spell_id": "51723", "priority": 1, "description": "AoE ability"},
+          {"spell": "Crimson Tempest", "spell_id": "121411", "priority": 2, "description": "AoE DoT"}
+        ]
+      }
+    },
+    "Shaman": {
+      "Elemental": {
+        "role": "DPS",
+        "spec_id": "262",
+        "single_target": [
+          {"spell": "Flame Shock", "spell_id": "8050", "priority": 1, "description": "Maintain DoT"},
+          {"spell": "Earth Shock", "spell_id": "8042", "priority": 2, "description": "At 6+ Lightning Shield charges"},
+          {"spell": "Lava Burst", "spell_id": "51505", "priority": 3, "description": "On cooldown"},
+          {"spell": "Lightning Bolt", "spell_id": "403", "priority": 4, "description": "Main cast"},
+          {"spell": "Elemental Blast", "spell_id": "117014", "priority": 5, "description": "If talented"}
+        ],
+        "aoe": [
+          {"spell": "Flame Shock", "spell_id": "8050", "priority": 1, "description": "On multiple targets"},
+          {"spell": "Chain Lightning", "spell_id": "421", "priority": 2, "description": "AoE ability"},
+          {"spell": "Earthquake", "spell_id": "61882", "priority": 3, "description": "Ground AoE"},
+          {"spell": "Thunderstorm", "spell_id": "51490", "priority": 4, "description": "AoE knockback"}
+        ]
+      },
+      "Enhancement": {
+        "role": "DPS",
+        "spec_id": "263",
+        "single_target": [
+          {"spell": "Windfury Weapon", "spell_id": "8232", "priority": 1, "description": "Maintain weapon enchant"},
+          {"spell": "Flametongue Weapon", "spell_id": "8024", "priority": 1, "description": "Maintain weapon enchant"},
+          {"spell": "Stormstrike", "spell_id": "17364", "priority": 2, "description": "Main ability"},
+          {"spell": "Lava Lash", "spell_id": "60103", "priority": 3, "description": "Off-hand ability"},
+          {"spell": "Lightning Bolt", "spell_id": "403", "priority": 4, "description": "Maelstrom Weapon at 5 stacks"},
+          {"spell": "Earth Shock", "spell_id": "8042", "priority": 5, "description": "Shock rotation"},
+          {"spell": "Unleash Elements", "spell_id": "73680", "priority": 6, "description": "Enhancement proc"}
+        ],
+        "aoe": [
+          {"spell": "Fire Nova", "spell_id": "1535", "priority": 1, "description": "Flame Shock spread"},
+          {"spell": "Chain Lightning", "spell_id": "421", "priority": 2, "description": "Maelstrom Weapon"},
+          {"spell": "Stormstrike", "spell_id": "17364", "priority": 3, "description": "Main ability"},
+          {"spell": "Lava Lash", "spell_id": "60103", "priority": 4, "description": "Spreads Flame Shock"}
+        ]
+      },
+      "Restoration": {
+        "role": "Healer",
+        "spec_id": "264",
+        "priority": [
+          {"spell": "Earth Shield", "spell_id": "974", "priority": 1, "description": "On tank"},
+          {"spell": "Riptide", "spell_id": "61295", "priority": 2, "description": "Smart heal HoT"},
+          {"spell": "Chain Heal", "spell_id": "1064", "priority": 3, "description": "Group damage healing"},
+          {"spell": "Greater Healing Wave", "spell_id": "77472", "priority": 4, "description": "Tank healing"},
+          {"spell": "Healing Wave", "spell_id": "331", "priority": 5, "description": "Efficient heal"},
+          {"spell": "Healing Rain", "spell_id": "73920", "priority": 6, "description": "AoE healing"}
+        ]
+      }
+    },
+    "Warlock": {
+      "Affliction": {
+        "role": "DPS",
+        "spec_id": "265",
+        "single_target": [
+          {"spell": "Curse of the Elements", "spell_id": "1490", "priority": 1, "description": "Damage amplifier"},
+          {"spell": "Agony", "spell_id": "980", "priority": 2, "description": "Maintain ramping DoT"},
+          {"spell": "Corruption", "spell_id": "172", "priority": 3, "description": "Maintain DoT"},
+          {"spell": "Unstable Affliction", "spell_id": "30108", "priority": 4, "description": "Maintain DoT"},
+          {"spell": "Haunt", "spell_id": "48181", "priority": 5, "description": "With buffs/procs"},
+          {"spell": "Soul Swap", "spell_id": "86121", "priority": 6, "description": "Soulburn combo for DoT transfer"},
+          {"spell": "Drain Soul", "spell_id": "1120", "priority": 7, "description": "Execute phase"},
+          {"spell": "Malefic Grasp", "spell_id": "103103", "priority": 8, "description": "Channel filler"}
+        ],
+        "aoe": [
+          {"spell": "Soul Swap", "spell_id": "86121", "priority": 1, "description": "Soulburn spread DoTs"},
+          {"spell": "Seed of Corruption", "spell_id": "27243", "priority": 2, "description": "AoE DoT explosion"},
+          {"spell": "Soul Swap", "spell_id": "86121", "priority": 3, "description": "Spread to new targets"}
+        ]
+      },
+      "Demonology": {
+        "role": "DPS",
+        "spec_id": "266",
+        "single_target": [
+          {"spell": "Corruption", "spell_id": "172", "priority": 1, "description": "Maintain DoT"},
+          {"spell": "Soul Fire", "spell_id": "6353", "priority": 2, "description": "Molten Core proc"},
+          {"spell": "Shadow Bolt", "spell_id": "686", "priority": 3, "description": "Main cast"},
+          {"spell": "Metamorphosis", "spell_id": "103958", "priority": 4, "description": "Demon form"},
+          {"spell": "Hand of Gul'dan", "spell_id": "105174", "priority": 5, "description": "Shadow orb spender"}
+        ],
+        "aoe": [
+          {"spell": "Corruption", "spell_id": "172", "priority": 1, "description": "On all targets"},
+          {"spell": "Hellfire", "spell_id": "1949", "priority": 2, "description": "Channel AoE"},
+          {"spell": "Immolation Aura", "spell_id": "104025", "priority": 3, "description": "Metamorphosis AoE"}
+        ]
+      },
+      "Destruction": {
+        "role": "DPS",
+        "spec_id": "267",
+        "single_target": [
+          {"spell": "Immolate", "spell_id": "348", "priority": 1, "description": "Maintain DoT"},
+          {"spell": "Conflagrate", "spell_id": "17962", "priority": 2, "description": "On cooldown"},
+          {"spell": "Chaos Bolt", "spell_id": "116858", "priority": 3, "description": "Burning Ember spender"},
+          {"spell": "Incinerate", "spell_id": "29722", "priority": 4, "description": "Main cast"},
+          {"spell": "Shadowburn", "spell_id": "17877", "priority": 5, "description": "Execute ability"}
+        ],
+        "aoe": [
+          {"spell": "Rain of Fire", "spell_id": "5740", "priority": 1, "description": "Channel AoE"},
+          {"spell": "Incinerate", "spell_id": "29722", "priority": 2, "description": "Fire and Brimstone empowered"},
+          {"spell": "Immolate", "spell_id": "348", "priority": 3, "description": "On multiple targets"}
+        ]
+      }
+    },
+    "Warrior": {
+      "Arms": {
+        "role": "DPS",
+        "spec_id": "71",
+        "single_target": [
+          {"spell": "Charge", "spell_id": "100", "priority": 1, "description": "Gap closer and rage"},
+          {"spell": "Mortal Strike", "spell_id": "12294", "priority": 2, "description": "Main ability"},
+          {"spell": "Colossus Smash", "spell_id": "86346", "priority": 3, "description": "Armor reduction window"},
+          {"spell": "Berserker Rage", "spell_id": "18499", "priority": 4, "description": "Enrage buff if missing"},
+          {"spell": "Overpower", "spell_id": "7384", "priority": 5, "description": "During Colossus Smash if 3+ charges"},
+          {"spell": "Slam", "spell_id": "1464", "priority": 6, "description": "During Colossus Smash"},
+          {"spell": "Overpower", "spell_id": "7384", "priority": 7, "description": "General use"},
+          {"spell": "Heroic Leap", "spell_id": "6544", "priority": 8, "description": "During Colossus Smash if not needed for movement"},
+          {"spell": "Heroic Strike", "spell_id": "78", "priority": 9, "description": "Rage dump"}
+        ],
+        "execute": [
+          {"spell": "Charge", "spell_id": "100", "priority": 1, "description": "Gap closer and rage"},
+          {"spell": "Mortal Strike", "spell_id": "12294", "priority": 2, "description": "Main ability"},
+          {"spell": "Colossus Smash", "spell_id": "86346", "priority": 3, "description": "Armor reduction"},
+          {"spell": "Execute", "spell_id": "5308", "priority": 4, "description": "During Colossus Smash"},
+          {"spell": "Execute", "spell_id": "5308", "priority": 5, "description": "Maintain Sudden Execute or above 100 rage"},
+          {"spell": "Overpower", "spell_id": "7384", "priority": 6, "description": "General use"},
+          {"spell": "Heroic Leap", "spell_id": "6544", "priority": 7, "description": "During Colossus Smash"},
+          {"spell": "Heroic Strike", "spell_id": "78", "priority": 8, "description": "Rage dump"}
+        ],
+        "aoe": [
+          {"spell": "Charge", "spell_id": "100", "priority": 1, "description": "Gap closer"},
+          {"spell": "Thunder Clap", "spell_id": "6343", "priority": 2, "description": "Deep Wounds on all targets"},
+          {"spell": "Sweeping Strikes", "spell_id": "12328", "priority": 3, "description": "Maintain cleave"},
+          {"spell": "Bladestorm", "spell_id": "46924", "priority": 4, "description": "With cooldowns"},
+          {"spell": "Mortal Strike", "spell_id": "12294", "priority": 5, "description": "Main ability"},
+          {"spell": "Colossus Smash", "spell_id": "86346", "priority": 6, "description": "Armor reduction"},
+          {"spell": "Slam", "spell_id": "1464", "priority": 7, "description": "During Colossus Smash"},
+          {"spell": "Overpower", "spell_id": "7384", "priority": 8, "description": "General use"},
+          {"spell": "Cleave", "spell_id": "845", "priority": 9, "description": "Rage dump"}
+        ]
+      },
+      "Fury": {
+        "role": "DPS",
+        "spec_id": "72",
+        "single_target": [
+          {"spell": "Charge", "spell_id": "100", "priority": 1, "description": "Gap closer and rage"},
+          {"spell": "Colossus Smash", "spell_id": "86346", "priority": 2, "description": "Armor reduction"},
+          {"spell": "Bloodthirst", "spell_id": "23881", "priority": 3, "description": "Main ability"},
+          {"spell": "Wild Strike", "spell_id": "100130", "priority": 4, "description": "Rage spender"},
+          {"spell": "Raging Blow", "spell_id": "85288", "priority": 5, "description": "With Enrage"},
+          {"spell": "Heroic Strike", "spell_id": "78", "priority": 6, "description": "Rage dump"}
+        ],
+        "aoe": [
+          {"spell": "Charge", "spell_id": "100", "priority": 1, "description": "Gap closer"},
+          {"spell": "Whirlwind", "spell_id": "1680", "priority": 2, "description": "AoE ability"},
+          {"spell": "Bloodthirst", "spell_id": "23881", "priority": 3, "description": "Main ability"},
+          {"spell": "Wild Strike", "spell_id": "100130", "priority": 4, "description": "Cleave damage"}
+        ]
+      },
+      "Protection": {
+        "role": "Tank",
+        "spec_id": "73",
+        "single_target": [
+          {"spell": "Charge", "spell_id": "100", "priority": 1, "description": "Gap closer"},
+          {"spell": "Shield Slam", "spell_id": "23922", "priority": 2, "description": "Main threat ability"},
+          {"spell": "Revenge", "spell_id": "6572", "priority": 3, "description": "Reactive ability"},
+          {"spell": "Devastate", "spell_id": "20243", "priority": 4, "description": "Armor reduction stacks"},
+          {"spell": "Thunder Clap", "spell_id": "6343", "priority": 5, "description": "Attack speed debuff"},
+          {"spell": "Heroic Strike", "spell_id": "78", "priority": 6, "description": "Rage dump"}
+        ],
+        "aoe": [
+          {"spell": "Charge", "spell_id": "100", "priority": 1, "description": "Gap closer"},
+          {"spell": "Thunder Clap", "spell_id": "6343", "priority": 2, "description": "AoE threat"},
+          {"spell": "Shockwave", "spell_id": "46968", "priority": 3, "description": "AoE stun"},
+          {"spell": "Revenge", "spell_id": "6572", "priority": 4, "description": "AoE threat"},
+          {"spell": "Cleave", "spell_id": "845", "priority": 5, "description": "Frontal cleave"}
+        ]
+      }
+    }
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "game_version": "5.4.8",
+    "expansion": "Mists of Pandaria Classic",
+    "last_updated": "2025-09-14",
+    "description": "Complete rotation data with spell IDs for MoP Classic addon development",
+    "author": "Generated for Prissm B.V.",
+    "addon_compatible": true,
+    "spell_id_format": "numeric_string",
+    "priority_system": "1-10 scale (1 = highest priority)",
+    "supported_features": [
+      "spell_ids",
+      "priority_system",
+      "role_classification",
+      "spec_ids",
+      "rotation_descriptions",
+      "aoe_rotations",
+      "single_target_rotations",
+      "execute_phases"
+    ]
+  }
+}

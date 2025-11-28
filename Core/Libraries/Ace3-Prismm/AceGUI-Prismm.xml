@@ -1,0 +1,8 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/ ..\FrameXML\UI.xsd">
+	<Script file="AceGUIWidget-Button-Prismm.lua"/>
+	<Script file="AceGUIWidget-ColorPicker-Prismm.lua"/>
+	<Script file="AceGUIWidget-EditBox-Prismm.lua"/>
+	<Script file="AceGUIWidget-MultiLineEditBox-Prismm.lua"/>
+	<Script file="AceGUIWidget-Slider-Prismm.lua"/>
+	<Script file="AceGUIWidget-DropDown-Prismm.lua"/>
+</Ui>

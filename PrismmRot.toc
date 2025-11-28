@@ -1,0 +1,86 @@
+## Interface: 50502
+## Title: PrismmRot
+## Notes: Rotation/priority helper for WoW Classic. Built from scratch.
+## Author: Prismm
+## Version: 1.0.3
+## SavedVariables: PrismmRotDB
+
+# Ensure globals file loads before any DB that references PrismmRot
+Core/InitGlobals.lua
+
+# Vendored libraries (ensure LibStub loads first)
+Core/Libraries/LibStub/LibStub.lua
+Core/Libraries/LibDualSpec-1.0/LibDualSpec-1.0.lua
+Core/Libraries/LibDualSpec-1.0/LibStub.lua
+Core/Libraries/CallbackHandler-1.0/CallbackHandler-1.0.lua
+
+# Shared-media & utility libs
+Core/Libraries/LibSharedMedia-3.0/lib.xml
+Core/Libraries/LibSharedMedia-3.0/LibSharedMedia-3.0.lua
+Core/Libraries/LibDataBroker/LibDataBroker-1.1.lua
+Core/Libraries/LibDeflate/LibDeflate.lua
+Core/Libraries/LibTranslit-1.0/LibTranslit-1.0.lua
+Core/Libraries/LibDispel/LibDispel.lua
+Core/Libraries/LibActionButton-1.0/LibActionButton-1.0.lua
+Core/Libraries/LibSimpleSticky/LibSimpleSticky.lua
+Core/Libraries/LibPrismmUiPlugin-1.0/LibPrismmUiPlugin-1.0.lua
+Core/Libraries/LibAceConfigHelper/LibAceConfigHelper.lua
+Core/Libraries/LibAnim/LibAnim.lua
+Core/Libraries/LibCustomGlow-1.0/LibCustomGlow-1.0.lua
+
+# Ace3 core (XML then Lua where applicable)
+Core/Libraries/Ace3/AceAddon-3.0/AceAddon-3.0.xml
+Core/Libraries/Ace3/AceAddon-3.0/AceAddon-3.0.lua
+Core/Libraries/Ace3/AceTimer-3.0/AceTimer-3.0.xml
+Core/Libraries/Ace3/AceTimer-3.0/AceTimer-3.0.lua
+Core/Libraries/Ace3/AceComm-3.0/AceComm-3.0.xml
+Core/Libraries/Ace3/AceComm-3.0/AceComm-3.0.lua
+Core/Libraries/Ace3/AceEvent-3.0/AceEvent-3.0.xml
+Core/Libraries/Ace3/AceEvent-3.0/AceEvent-3.0.lua
+Core/Libraries/Ace3/AceDB-3.0/AceDB-3.0.xml
+Core/Libraries/Ace3/AceDB-3.0/AceDB-3.0.lua
+Core/Libraries/Ace3/AceDBOptions-3.0/AceDBOptions-3.0.xml
+Core/Libraries/Ace3/AceDBOptions-3.0/AceDBOptions-3.0.lua
+Core/Libraries/Ace3/AceConsole-3.0/AceConsole-3.0.xml
+Core/Libraries/Ace3/AceConsole-3.0/AceConsole-3.0.lua
+Core/Libraries/Ace3/AceHook-3.0/AceHook-3.0.xml
+Core/Libraries/Ace3/AceHook-3.0/AceHook-3.0.lua
+Core/Libraries/Ace3/AceGUI-3.0/AceGUI-3.0.xml
+Core/Libraries/Ace3/AceGUI-3.0/AceGUI-3.0.lua
+Core/Libraries/AceGUI-3.0-SharedMediaWidgets/widget.xml
+Core/Libraries/Ace3/AceLocale-3.0/AceLocale-3.0.xml
+Core/Libraries/Ace3/AceLocale-3.0/AceLocale-3.0.lua
+Core/Libraries/Ace3/AceConfig-3.0/AceConfig-3.0.xml
+Core/Libraries/Ace3/AceConfig-3.0/AceConfig-3.0.lua
+Core/Libraries/Ace3/AceConfig-3.0/AceConfigCmd-3.0/AceConfigCmd-3.0.lua
+Core/Libraries/Ace3/AceConfig-3.0/AceConfigDialog-3.0/AceConfigDialog-3.0.lua
+Core/Libraries/Ace3/AceConfig-3.0/AceConfigRegistry-3.0/AceConfigRegistry-3.0.lua
+
+# Prismm-specific Ace skins / integrations (override/shims)
+Core/Libraries/PrismmAce3/AceLocale-3.0/AceLocale-3.0.xml
+Core/Libraries/PrismmAce3/AceLocale-3.0/AceLocale-3.0.lua
+Core/Libraries/PrismmAce3/AceConfig-3.0/AceConfig-3.0.xml
+Core/Libraries/PrismmAce3/AceConfig-3.0/AceConfig-3.0.lua
+Core/Libraries/PrismmAce3/AceConfig-3.0/AceConfigCmd-3.0/AceConfigCmd-3.0.lua
+Core/Libraries/PrismmAce3/AceConfig-3.0/AceConfigDialog-3.0/AceConfigDialog-3.0.lua
+Core/Libraries/PrismmAce3/AceConfig-3.0/AceConfigRegistry-3.0/AceConfigRegistry-3.0.lua
+
+# AceGUI-Prismm widget skins (XML loads the widget scripts; do not list individual files)
+Core/Libraries/Ace3-Prismm/AceGUI-Prismm.xml
+
+# Internal libraries (addon helpers)
+Core/Libraries/LibClassicSpecs.lua
+Core/Libraries/UiToolKit.lua
+
+# Core modules
+Resources/IconsIndex.lua
+Core/Database/ProcJson/ProcDB.lua
+Core/Database/ProcJson/ProcMap.lua
+Core/Profiles/Profiles.lua
+Core/PrismmRot.lua
+Core/Database/RotationFromJson.lua
+Core/UI/UI.lua
+
+# Main entry
+PrismmRot.lua
+Core/UI/AceConfigWithProfiles.lua
